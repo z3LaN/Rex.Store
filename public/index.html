@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rex Store | سكربتات وخدمات FiveM</title>
+<meta name="description" content="متجر سكربتات FiveM وخدمات البرمجة وحل مشاكل السيرفرات">
+<link rel="icon" href="/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></symbol>
+  <symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9z"/></symbol>
+  <symbol id="i-head" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="2" y="14" width="4" height="6" rx="1"/><rect x="18" y="14" width="4" height="6" rx="1"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-11 11M22 2l-7 20-4-9-9-4z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><img src="/logo.png" alt=""><span id="brandName">Rex Store</span></a>
+  <nav class="links"><a href="#" class="on">الرئيسية</a><a href="#store">المتجر</a><a href="#services">خدماتنا</a><a href="#works">أعمالنا</a><a href="#custom">طلب خاص</a><a href="#faq">الأسئلة</a></nav>
+  <div class="actions">
+    <a class="btn ghost" href="#custom">تواصل معنا</a>
+    <button class="btn cartbtn" id="cartOpen"><svg class="ic"><use href="#i-cart"/></svg>السلة<b id="cartN">0</b></button>
+  </div>
+</div></header>
+
+<main>
+<section class="hero">
+  <img class="hero-art" src="/logo.png" alt="">
+  <div class="wrap hero-in"><div class="hero-txt">
+    <span class="tagline" id="heroTag"></span>
+    <h1><span id="heroTitle"></span><em id="heroAccent"></em></h1>
+    <p id="heroText"></p>
+    <div class="cta">
+      <a class="btn" href="#store"><svg class="ic"><use href="#i-cart"/></svg>تصفح المتجر</a>
+      <a class="btn ghost" href="#custom"><svg class="ic"><use href="#i-send"/></svg>تواصل معنا</a>
+    </div>
+  </div></div>
+</section>
+
+<div class="wrap"><div class="feats">
+  <div class="feat"><svg class="ic"><use href="#i-head"/></svg><b>خبرة في فايف ام</b><span>فريق محترف ومتمرس</span></div>
+  <div class="feat"><svg class="ic"><use href="#i-code"/></svg><b>برمجة مخصصة</b><span>حسب طلبك</span></div>
+  <div class="feat"><svg class="ic"><use href="#i-star"/></svg><b>جودة عالية</b><span>سكربتات مجرّبة</span></div>
+  <div class="feat"><svg class="ic"><use href="#i-shield"/></svg><b>دعم فني</b><span>نتواصل معك عبر واتساب</span></div>
+</div></div>
+
+<section class="blk" id="services"><div class="wrap">
+  <h2 class="sh">خدماتنا</h2><p class="sub">كل ما تحتاجه لسيرفرك في مكان واحد</p>
+  <div class="svc-grid">
+    <a class="svc-feat" href="#store"><img src="/logo.png" alt=""><small>FiveM</small><h3>سكربتات جاهزة</h3><p>طوّر سيرفرك بأسهل طريقة</p><span style="color:var(--accent2);font-weight:600">تصفح الآن ‹</span></a>
+    <div class="svc"><svg class="ic"><use href="#i-cart"/></svg><h3>سكربتات جاهزة</h3><p>مجموعة من السكربتات الجاهزة لسيرفر فايف ام.</p><a href="#store">تصفح المتجر ‹</a></div>
+    <div class="svc"><svg class="ic"><use href="#i-server"/></svg><h3>تركيب وإعداد</h3><p>نركّب السكربتات ونضبطها مع الإطار عندك (ESX / QBCore).</p><a href="#custom">اطلب الخدمة ‹</a></div>
+    <div class="svc"><svg class="ic"><use href="#i-wrench"/></svg><h3>تعديل وحلول للمشاكل</h3><p>فحص الأخطاء وإصلاح الكراش وتحسين الأداء.</p><a href="#custom">اطلب الخدمة ‹</a></div>
+    <div class="svc"><svg class="ic"><use href="#i-code"/></svg><h3>برمجة سكربتات مخصصة</h3><p>نحوّل فكرتك إلى سكربت احترافي حسب طلبك.</p><a href="#custom">اطلب الخدمة ‹</a></div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="statbar">
+  <div><svg class="ic"><use href="#i-box"/></svg><p><b id="sP">0</b><span>منتج متوفر</span></p></div>
+  <div><svg class="ic"><use href="#i-grid"/></svg><p><b id="sC">0</b><span>تصنيف</span></p></div>
+  <div><svg class="ic"><use href="#i-folder"/></svg><p><b id="sW">0</b><span>مشروع منفّذ</span></p></div>
+  <div><svg class="ic"><use href="#i-head"/></svg><p><b>واتساب</b><span>تواصل مباشر</span></p></div>
+</div></div>
+
+<section class="blk" id="store"><div class="wrap">
+  <h2 class="sh">المتجر</h2><p class="sub">سكربتات وخدمات جاهزة للطلب</p>
+  <div class="chips" id="chips"></div>
+  <div class="grid" id="products"></div>
+</div></section>
+
+<section class="blk" id="works"><div class="wrap">
+  <h2 class="sh">أعمالنا</h2><p class="sub">بعض من المشاريع التي نفذناها</p>
+  <div class="grid" id="works-grid"></div>
+</div></section>
+
+<section class="blk" id="custom"><div class="wrap">
+  <h2 class="sh">اطلب خدمة مخصصة</h2><p class="sub">اكتب فكرتك وتنفتح لك رسالة واتساب جاهزة</p>
+  <form class="form" id="customForm">
+    <div class="form2">
+      <div><label for="cn">الاسم</label><input id="cn" required maxlength="80"></div>
+      <div><label for="cp">رقم الجوال</label><input id="cp" required inputmode="tel" placeholder="9665xxxxxxxx"></div>
+    </div>
+    <label for="ct">عنوان الطلب</label><input id="ct" required maxlength="120" placeholder="مثال: نظام عصابات">
+    <label for="cd">الوصف</label><textarea id="cd" required maxlength="2000"></textarea>
+    <label for="cb">الميزانية (اختياري)</label><input id="cb" maxlength="40">
+    <div class="err" id="cerr"></div>
+    <button class="btn"><svg class="ic"><use href="#i-send"/></svg>أرسل الطلب عبر واتساب</button>
+  </form>
+</div></section>
+
+<section class="blk" id="faq"><div class="wrap">
+  <h2 class="sh">الأسئلة الشائعة</h2><div id="faq-list" style="margin-top:18px"></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span id="foot"></span><span id="contact"></span></div></footer>
+
+<dialog id="dProd"><button class="x" data-close aria-label="إغلاق">×</button><div id="prodBody"></div></dialog>
+<dialog id="dCart"><button class="x" data-close aria-label="إغلاق">×</button><h2>السلة</h2><div id="cartBody"></div></dialog>
+<dialog id="dCheck"><button class="x" data-close aria-label="إغلاق">×</button><h2>إتمام الطلب</h2>
+  <form id="checkForm">
+    <label for="kn">الاسم</label><input id="kn" required maxlength="80">
+    <label for="kp">رقم الجوال</label><input id="kp" required inputmode="tel">
+    <label for="kt">ملاحظات</label><textarea id="kt" maxlength="500" style="min-height:70px"></textarea>
+    <div class="err" id="kerr"></div>
+    <button class="btn">أرسل الطلب عبر واتساب</button>
+  </form>
+</dialog>
+<div class="toast" id="toast" hidden></div>
+<script src="/store.js"></script>
+</body>
+</html>

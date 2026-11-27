@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "nextId": 107,
+    "secret": "34b56124daf6611861fe06b149a74f5ad13fd3bd5a4e977ca5a7026e052a9528"
+  },
+  "admin": {
+    "user": "admin",
+    "pass": "de14d4ac89a106c5a363f7bd5ed09dcf:e3f5b37093c333ab2aa197e6133e7ab4b4fe061e00101df99476e3684ae8c4d70cba4462961dffe59ea6e1d8040bea8629f2cd28192503ed5cb5ad1574561f32"
+  },
+  "settings": {
+    "storeName": "Rex Store",
+    "tagline": "سكربتات وخدمات FiveM",
+    "heroTag": "مركزك الأول لكل ما يخص فايف ام",
+    "heroTitle": "سكربتات وخدمات فايف ام",
+    "heroAccent": "بجودة احترافية",
+    "heroText": "نقدم لك سكربتات جاهزة وبرمجة مخصصة وحل لمشاكل السيرفرات، لنساعدك في بناء سيرفرك بأعلى مستوى.",
+    "whatsapp": "966572428855",
+    "email": "tmn100690@gmail.com",
+    "discord": "https://discord.gg/r9x",
+    "currency": "ر.س"
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "سكربتات CFW"
+    },
+    {
+      "id": 2,
+      "name": "سكربتات QBCore"
+    },
+    {
+      "id": 3,
+      "name": "خدمات برمجية"
+    },
+    {
+      "id": 4,
+      "name": "حلول السيرفرات"
+    }
+  ],
+  "products": [
+    {
+      "id": 10,
+      "name": "𝗢𝗽𝗲𝗻 𝗦𝘁𝗼𝗿𝗲",
+      "desc": "منتج تجريبي",
+      "price": 100,
+      "oldPrice": 200,
+      "category": 1,
+      "stock": 100,
+      "image": "https://cdn.discordapp.com/attachments/1572575271125524490/1572575433835151380/29b454c1bc3410ed.png?ex=6b0a1340&is=6b08c1c0&hm=763a13370888ff0deb90cec84dc5bffc4a2624b3d8643313e2a09c0df1565a4c&",
+      "features": "واجهة عربية\nسهل التعديل\nدعم فني",
+      "active": true
+    },
+    {
+      "id": 11,
+      "name": "إصلاح مشاكل السيرفر (مثال)",
+      "desc": "فحص وإصلاح الأخطاء والأداء. منتج تجريبي.",
+      "price": 100,
+      "oldPrice": 0,
+      "category": 4,
+      "stock": -1,
+      "image": "",
+      "features": "فحص الـ console\nتحسين الأداء",
+      "active": true
+    }
+  ],
+  "orders": [
+    {
+      "id": 101,
+      "code": "RX-101",
+      "customerId": 100,
+      "customerName": "فق",
+      "phone": "0572428844",
+      "type": "cart",
+      "items": [
+        {
+          "id": 10,
+          "name": "نظام وظائف متكامل (مثال)",
+          "price": 150,
+          "qty": 1
+        },
+        {
+          "id": 11,
+          "name": "إصلاح مشاكل السيرفر (مثال)",
+          "price": 100,
+          "qty": 1
+        }
+      ],
+      "custom": null,
+      "note": "فق",
+      "total": 250,
+      "status": "new",
+      "createdAt": "2026-10-28T20:26:10.822Z"
+    },
+    {
+      "id": 106,
+      "code": "RX-106",
+      "customerId": 105,
+      "customerName": "tsd",
+      "phone": "0572428855",
+      "type": "cart",
+      "items": [
+        {
+          "id": 10,
+          "name": "نظام وظائف متكامل (مثال)",
+          "price": 100,
+          "qty": 1
+        }
+      ],
+      "custom": null,
+      "note": "hghfdhdhrsdsdfg",
+      "total": 100,
+      "status": "new",
+      "createdAt": "2026-11-26T22:35:52.948Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": 100,
+      "name": "فق",
+      "phone": "0572428844",
+      "note": "",
+      "createdAt": "2026-10-28T20:26:10.822Z"
+    },
+    {
+      "id": 105,
+      "name": "tsd",
+      "phone": "0572428855",
+      "note": "",
+      "createdAt": "2026-11-26T22:35:52.948Z"
+    }
+  ],
+  "portfolio": [],
+  "faq": [
+    {
+      "id": 20,
+      "q": "كيف أطلب؟",
+      "a": "أضف المنتج للسلة، عبّي بياناتك، وتنفتح لك رسالة واتساب جاهزة للإرسال."
+    },
+    {
+      "id": 21,
+      "q": "متى يتم التسليم؟",
+      "a": "بعد تأكيد الطلب والدفع نتواصل معك عبر واتساب لتسليم الملفات."
+    }
+  ]
+}
